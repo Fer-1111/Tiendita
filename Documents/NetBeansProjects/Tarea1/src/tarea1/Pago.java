@@ -4,6 +4,8 @@
  */
 package tarea1;
 
+import java.util.Date;
+
 /**
  *
  * @author Sergio Opazo Z
