@@ -6,7 +6,6 @@ public class Articulo {
    private String descripcion;
    private float precio;
 
-
     public float getPeso() {
         return peso;
     }
