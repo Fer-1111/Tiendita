@@ -1,20 +1,31 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package tarea1;
 
-/**
- *
- * @author Sergio Opazo Z
- */
-public class DetalleOrden {
+public class DetalleOrden{
     private int cantidad;
-    public DetalleOrden(int cantidad) {
+    Articulo ar = new Articulo();
+
+    public float calcPrecio(){
+        return (float) (ar.getPrecio()+calcIVA())*cantidad;
+    }
+    public float calcPrecioSinIVA(){
+        return ar.getPrecio()*cantidad;
+    }
+    public float calcIVA(){
+        return (float) (ar.getPrecio()*0.19)*cantidad;
+    }
+    public float calcPeso(){
+        return ar.getPeso();
+    }
+
+    public DetalleOrden(int cantidad){
         this.cantidad = cantidad;
-    }    
-    public void calcPrecio(){}
-    public void calcPrecioSinIVA(){}
-    public void calcIVA(){}
-    public void calcPeso(){}
+    }
+
+    public int getCantidad() {
+        return cantidad;
+    }
+
+    public void setCantidad(int cantidad) {
+        this.cantidad = cantidad;
+    }   
 }
